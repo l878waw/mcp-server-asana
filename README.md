@@ -304,7 +304,14 @@ Another example:
      - https://app.asana.com/0/my-apps
    - More details here: https://developers.asana.com/docs/personal-access-token
 
-3. **Installation Options**:
+3. **Offline environments**:
+
+   If you are setting up the server on a machine without internet access you
+   must have the compiled `dist/` directory and the `node_modules` folder
+   available. Copy these from another machine where the project can be built and
+   dependencies can be installed.
+
+4. **Installation Options**:
 
    ### For Claude Desktop:
    Add the following to your `claude_desktop_config.json`:
