@@ -6,3 +6,8 @@ updates:
       interval: "daily"          # Check for updates every day
       time: "02:00"              # UTC — adjust if you like
     open-pull-requests-limit: 5  # Don’t spam your queue
+    # Optionally filter by severity:
+    # allow:
+    #   - dependency-type: "direct"
+    #     update-types: ["version-update:semver-patch", "version-update:semver-minor"]
+
