@@ -304,7 +304,14 @@ Another example:
      - https://app.asana.com/0/my-apps
    - More details here: https://developers.asana.com/docs/personal-access-token
 
-3. **Installation Options**:
+3. **Offline environments**:
+
+   If you are setting up the server on a machine without internet access you
+   must have the compiled `dist/` directory and the `node_modules` folder
+   available. Copy these from another machine where the project can be built and
+   dependencies can be installed.
+
+4. **Installation Options**:
 
    ### For Claude Desktop:
    Add the following to your `claude_desktop_config.json`:
@@ -341,6 +348,28 @@ You can find the current beta release, if any, with either:
 
 1. https://www.npmjs.com/package/@roychri/mcp-server-asana?activeTab=versions
 2. `npm dist-tag ls @roychri/mcp-server-asana`
+
+## Build
+
+To build this project locally, first install the dependencies and then run the
+build script:
+
+```bash
+npm install
+npm run build
+```
+
+This will produce `dist/index.js`. Start the server with one of the following
+commands:
+
+```bash
+npm start
+# or
+node dist/index.js
+```
+
+These steps require network access in order to download the necessary
+dependencies during `npm install`.
 
 ## Troubleshooting
 
