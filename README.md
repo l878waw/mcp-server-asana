@@ -342,6 +342,28 @@ You can find the current beta release, if any, with either:
 1. https://www.npmjs.com/package/@roychri/mcp-server-asana?activeTab=versions
 2. `npm dist-tag ls @roychri/mcp-server-asana`
 
+## Build
+
+To build this project locally, first install the dependencies and then run the
+build script:
+
+```bash
+npm install
+npm run build
+```
+
+This will produce `dist/index.js`. Start the server with one of the following
+commands:
+
+```bash
+npm start
+# or
+node dist/index.js
+```
+
+These steps require network access in order to download the necessary
+dependencies during `npm install`.
+
 ## Troubleshooting
 
 If you encounter permission errors:
