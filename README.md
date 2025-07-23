@@ -354,6 +354,14 @@ If you encounter permission errors:
 
 Clone this repo and start hacking.
 
+### Run the version tests
+
+Execute the basic checks with:
+
+```bash
+npm test
+```
+
 ### Test it locally with the MCP Inspector
 
 If you want to test your changes, you can use the MCP Inspector like this:
