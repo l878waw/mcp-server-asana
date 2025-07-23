@@ -1,0 +1,8 @@
+version: 2
+updates:
+  - package-ecosystem: "npm"
+    directory: "/"               # Location of package.json
+    schedule:
+      interval: "daily"          # Check for updates every day
+      time: "02:00"              # UTC — adjust if you like
+    open-pull-requests-limit: 5  # Don’t spam your queue
